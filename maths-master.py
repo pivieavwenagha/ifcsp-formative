@@ -9,6 +9,7 @@ hard_a = [20,10,13,15,30]
 #Subroutines for each difficulty mode
 
 def easy_mode(points):
+    print("Entering easy mode...")
     for i in range(5):
         print(easy_q[i])
         answer = int(input(""))
@@ -19,7 +20,7 @@ def easy_mode(points):
             print("Wrong. The answer is", easy_a[i])
     return points
 def med_mode(points):
-
+    print("Entering medium mode...")
     for i in range(5):
         print(med_q[i])
         answer = int(input(""))
@@ -30,6 +31,7 @@ def med_mode(points):
             print("Wrong. The answer is", med_a[i])
     return points
 def hard_mode(points):
+    print("Entering hard mode...")
     for i in range(5):
         print(hard_q[i])
         answer = int(input(""))
@@ -43,27 +45,28 @@ def hard_mode(points):
 #Main program logic
 
 running = True
-name = input("Welcome to this maths quiz game! What's your name? ")
+name = input("Welcome to Maths Master! What's your name? ")
 
 
-while running ==True:
+while running ==True: #while loop that keeps the program running until the user wants to stop
 
-    print("Hi there", name, "What mode would you like to try? Easy (1), medium (2) or hard (3)?")
+    print(f"Hi there {name}, what mode would you like to try? Each contains 5 questions. Easy (1), medium (2) or hard (3)?")
     mode = int(input(""))
 
     match mode:
         case 1:
-            points = easy_mode(0) #Starting with 0 each time
+            points = easy_mode(0) #Starting with 0 points each time the mode resets
         case 2:
             points = med_mode(0)
         case 3:
             points = hard_mode(0)
-        case _:
+        case _: #validation
             print("That is not an option. Please restart the game.")
             quit()
 
-    print("Well done", name, "You earned", points, "points!")
-    keep_running = input("Do you want to go again (y/n)?" )
+    print(f"Well done {name}, you earned {points} points!")
+    keep_running = input("Do you want to go again (y/n)?") 
+    
     if keep_running =="n":
         running = False
         print("See you next time!")
