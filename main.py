@@ -1,5 +1,5 @@
 
-import levels
+import modes
 import questions_and_answers
 
 running = True
@@ -12,11 +12,11 @@ while running ==True: #the user is able to play multiple rounds without restarti
 
     match mode: 
         case 1:
-            points = levels.easy_mode(0) #Resets the points each time a subroutine is run
+            points = modes.easy_mode(0) #Resets the points each time a subroutine is run
         case 2:
-            points = levels.med_mode(0)
+            points = modes.med_mode(0)
         case 3:
-            points = levels.hard_mode(0)
+            points = modes.hard_mode(0)
         case _:
             print("That is not an option. Please restart the game.")
             quit()
