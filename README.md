@@ -34,7 +34,7 @@ Go to https://www.python.org/downloads/
 
 Figure 1 below shows a screenshot of the linked website
 
-![Python installation site screenshot](install_python_site.png)
+![Python installation site screenshot](docs/install_python_site.png)
 
 Click 'Download Python 3.x' (must be 3.10 or later), or if not using macOS, click the yellow hyperlink for your OS and follow the steps to download.
 
@@ -47,4 +47,4 @@ Run the downloaded installer and follow the steps until all of the necessary pac
 
 Figure 2 below shows a run-through of the game in a terminal window
 
-![How to Play](how_to_play.png)
+![How to Play](docs/how_to_play.png)
